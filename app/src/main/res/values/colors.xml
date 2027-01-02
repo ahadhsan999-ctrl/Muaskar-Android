@@ -1,0 +1,31 @@
+<resources>
+    <color name="bg_0">#F4F3FB</color>
+    <color name="bg_1">#FFFFFF</color>
+    <color name="bg_2">#ECEAF7</color>
+    <color name="bg_3">#E2DEF2</color>
+    <color name="border_1">#DBD6EE</color>
+    <color name="text_1">#121026</color>
+    <color name="text_2">#454066</color>
+    <color name="text_3">#6D6790</color>
+    <color name="accent">#7C3AED</color>
+    <color name="accent_2">#3B82F6</color>
+    <color name="accent_soft">#1F7C3AED</color>
+    <color name="success">#059669</color>
+    <color name="success_soft">#1A059669</color>
+    <color name="warning">#D97706</color>
+    <color name="warning_soft">#1AD97706</color>
+    <color name="danger">#DC2626</color>
+    <color name="danger_soft">#1ADC2626</color>
+    <color name="dial_track">#E2DEF2</color>
+    <color name="dial_tick">#BFB9DC</color>
+    <color name="white">#FFFFFF</color>
+    <color name="stealth_surface">#F0110E22</color>
+    <color name="stealth_stroke">#80A78BFA</color>
+    <color name="hero_start">#FFFFFF</color>
+    <color name="hero_end">#EFEBFD</color>
+    <color name="hero_border">#D5CEE9</color>
+    <color name="nav_bg">#F7F5FF</color>
+    <color name="nav_border">#D5CEE9</color>
+    <color name="nav_active_bg">#247C3AED</color>
+    <color name="nav_active_border">#667C3AED</color>
+</resources>
