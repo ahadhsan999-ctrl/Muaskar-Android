@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/stealthRoot"
+    android:layout_width="28dp"
+    android:layout_height="118dp"
+    android:alpha="0.16"
+    android:background="@android:color/transparent"
+    android:contentDescription="@string/switch_tooltip">
+
+    <!-- Sleek flush bezel glass edge handle with subtle inner sheen -->
+    <FrameLayout
+        android:id="@+id/stealthHandle"
+        android:layout_width="8dp"
+        android:layout_height="96dp"
+        android:layout_gravity="right|center_vertical"
+        android:background="@drawable/bg_edge_handle_right">
+
+        <View
+            android:id="@+id/stealthCoreDot"
+            android:layout_width="2.5dp"
+            android:layout_height="28dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_edge_core" />
+    </FrameLayout>
+</FrameLayout>
