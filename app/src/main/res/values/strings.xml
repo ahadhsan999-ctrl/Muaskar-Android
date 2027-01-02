@@ -1,0 +1,94 @@
+<resources>
+    <string name="app_name">معسكر التركيز</string>
+    <string name="app_subtitle">غرفة قيادة التركيز · قفل فولاذي لا يفصل</string>
+
+    <!-- Bottom Navigation -->
+    <string name="tab_focus">التركيز</string>
+    <string name="tab_plan">الخطة</string>
+    <string name="tab_apps">التطبيقات</string>
+    <string name="tab_stats">الإنجازات</string>
+
+    <!-- Permissions / Protection -->
+    <string name="section_permissions">درع الحماية الفولاذي (6 خطوات)</string>
+    <string name="perm_accessibility">الحماية الفورية (إمكانية الوصول)</string>
+    <string name="perm_accessibility_sub">يعترض أي تطبيق أو تقسيم شاشة في أقل من 20ms</string>
+    <string name="perm_usage">الوصول إلى استخدام التطبيقات</string>
+    <string name="perm_usage_sub">لمراقبة التطبيق المفتوح وإغلاق أي مشتت</string>
+    <string name="perm_overlay">العرض فوق التطبيقات</string>
+    <string name="perm_overlay_sub">لعرض درع القفل الكامل والزر المخفي على الحافة</string>
+    <string name="perm_device_admin">منع حذف التطبيق (مدير الجهاز)</string>
+    <string name="perm_device_admin_sub">يمنع إلغاء التثبيت أثناء الجلسة النشطة</string>
+    <string name="perm_battery">استثناء تحسين البطارية</string>
+    <string name="perm_battery_sub">يمنع النظام من قتل القفل بعد إعادة التشغيل</string>
+    <string name="perm_notif">إشعارات الجلسة</string>
+    <string name="perm_notif_sub">تُبقي العداد والحماية في الخلفية دائماً</string>
+    <string name="oem_autostart_btn">⚙️ فتح التشغيل التلقائي (لثبات القفل بعد إعادة التشغيل)</string>
+    <string name="granted">مفعّل ✓</string>
+    <string name="grant_btn">تفعيل</string>
+    <string name="accessibility_service_label">معسكر التركيز — الحماية الفورية</string>
+    <string name="accessibility_service_desc">يعترض أي تطبيق غير مسموح أو تقسيم شاشة أو نوافذ عائمة أو إعدادات أثناء جلسة التركيز في أقل من 20ms بدون قراءة أي محتوى.</string>
+    <string name="device_admin_label">معسكر التركيز — منع الحذف</string>
+
+    <!-- Strict Lock Shield -->
+    <string name="shield_title">ركّز في مذاكرتك! 🔒</string>
+    <string name="shield_subtitle">هذا التطبيق محظور تماماً حتى تنتهي جلسة التركيز</string>
+    <string name="shield_tamper_subtitle">ممنوع فتح الإعدادات أو إلغاء الحماية قبل انتهاء الوقت</string>
+    <string name="shield_return_btn">العودة لتطبيق المذاكرة</string>
+
+    <!-- Session Setup & Active Lock -->
+    <string name="section_profiles">أوضاع سريعة محفوظة</string>
+    <string name="save_profile_btn">+ حفظ الوضع</string>
+    <string name="profiles_empty">احفظ مادتك ووقتك وتطبيقاتك للبدء بضغطة واحدة.</string>
+    <string name="section_session">حدّد مدة التركيز</string>
+    <string name="hint_subject">اسم المادة أو الهدف (مثال: رياضيات، فيزياء…)</string>
+    <string name="dial_hint">اسحب الحلقة (60 تدريج) أو استخدم القوالب السريعة</string>
+    <string name="custom_duration_btn">⏱ ساعات ودقائق مخصصة</string>
+    <string name="strict_mode_title">القفل الصارم الفولاذي</string>
+    <string name="strict_mode_desc">لا يُلغى قبل انتهاء الوقت، يستمر بعد إعادة التشغيل، ويدعم المنصات المثبتة كتطبيق.</string>
+    <string name="sound_alert">نغمة هادئة عند انتهاء الجلسة</string>
+    <string name="start_focus">🔒 ابدأ القفل الفولاذي الآن</string>
+    <string name="stop_focus">إنهاء الجلسة</string>
+    <string name="active_session_title">🔒 القفل الصارم نشط الآن</string>
+    <string name="active_locked_note">الجلسة مقفلة تماماً حتى يصل العداد إلى 00:00:00 — حتى لو أعدت تشغيل الهاتف أو أغلقت التطبيق من الخلفية.</string>
+    <string name="allowed_apps_quick_launch">التطبيقات المسموحة (اضغط للفتح)</string>
+    <string name="manage_apps_shortcut">تحديد التطبيقات والزر المخفي</string>
+
+    <!-- Hidden Switcher -->
+    <string name="section_stealth">الزر العائم المخفي على الحافة</string>
+    <string name="stealth_desc">شريط زجاجي رفيع يلتصق بأي حافة · ضغطة = تبديل فوري · ضغطتين = كبسولة الوقت · مطولة = قائمة بالأيقونات · سحب حر لليمين أو اليسار</string>
+    <string name="stealth_enable">تفعيل الزر المخفي العائم</string>
+    <string name="stealth_edge">الحافة</string>
+    <string name="edge_right">يمين</string>
+    <string name="edge_left">يسار</string>
+    <string name="stealth_opacity">الشفافية (0% = مخفي تماماً)</string>
+    <string name="stealth_preview_btn">جرّب الزر العائم الآن (6 ثوانٍ)</string>
+
+    <!-- Apps Tab -->
+    <string name="section_apps">التطبيقات والمنصات المسموح بها</string>
+    <string name="apps_locked_banner">قائمة التطبيقات مقفلة خلال الجلسة النشطة ولا يمكن تعديلها إلا بعد انتهاء المدة.</string>
+    <string name="apps_webapk_note">💡 عند اختيار أي منصة تعليمية مثبّتة كتطبيق (WebAPK)، يتم ربطها تلقائياً بمتصفحها لمنع الخروج الخطأ.</string>
+    <string name="hint_search_apps">ابحث في التطبيقات أو المنصات…</string>
+    <string name="filter_selected_only">المحددة فقط</string>
+    <string name="loading_apps">جاري تحميل التطبيقات والمنصات…</string>
+    <string name="no_apps_found">لا توجد تطبيقات مطابقة</string>
+
+    <!-- Stats & Goals -->
+    <string name="section_stats">ملخص إنجازاتك</string>
+    <string name="section_goals">الأهداف (يومي + أسبوعي يبدأ السبت)</string>
+    <string name="save_goal">حفظ</string>
+    <string name="heatmap_title">نشاط آخر 30 يوم</string>
+    <string name="recent_sessions_btn">سجل الجلسات</string>
+    <string name="clear_history_btn">مسح السجل</string>
+
+    <!-- Misc -->
+    <string name="notif_channel_name">جلسة التركيز النشطة</string>
+    <string name="notif_channel_desc">يعرض الوقت المتبقي ويحافظ على عمل القفل الصارم والزر المخفي</string>
+    <string name="select_one_app">اختر تطبيقاً واحداً على الأقل من تبويب التطبيقات</string>
+    <string name="missing_usage_perm">فعّل صلاحية استخدام التطبيقات أولاً</string>
+    <string name="missing_overlay_perm">فعّل صلاحية العرض فوق التطبيقات لتشغيل الدرع والزر المخفي</string>
+    <string name="switch_tooltip">تبديل للتطبيق المسموح</string>
+    <string name="picker_close">إغلاق</string>
+    <string name="picker_open_app">العودة لمعسكر التركيز</string>
+    <string name="summary_title">🎉 خلصت الجلسة بنجاح!</string>
+    <string name="summary_ok">تمام</string>
+</resources>
